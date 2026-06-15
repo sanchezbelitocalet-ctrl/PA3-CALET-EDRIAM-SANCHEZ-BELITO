@@ -1,0 +1,572 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    --color1:#733A19;
+    --color2:#D9BD9C;
+    --color3:#D9D9D9;
+    --color4:#262626;
+}
+main{
+    min-height: 100vh;
+   background: linear-gradient(rgba(5,7,12,0.4),rgba(5,7,12,0.4)),
+   url("https://images.squarespace-cdn.com/content/v1/530e6f89e4b0f62bb1b853af/1415804413001-EY599HTB0S4UHJB48WVN/IMG_6516.JPG") no-repeat center center fixed; 
+    background-size:cover;/*cubrir todo*/
+    color:white;
+    
+}
+
+#contenedor{    
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform: translateX(-50%) translateY(-50%);
+    text-align: center;  
+    font-family: Helvetica, sans-serif;    
+}
+#navegador{
+    position: sticky;
+    top:0;
+    background-color: white;
+    z-index: 20;
+    border:1px solid white;
+}
+.menu{
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+    margin:20px 0;
+    gap: 20px;
+}
+.menu li{
+    padding:10px;
+    list-style: none;
+}
+.menu li a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px; 
+    text-decoration: none;
+}
+
+.menu li a:hover{
+    opacity: 0.5;
+    color:#c2bdbb;
+}
+
+.redes{
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+    
+}
+.redes li a{
+    padding: 5px;
+}
+.redes li a:hover{
+    opacity: 0.5;
+}
+.redes li a img{
+    filter: invert(100%);
+}
+h1{
+    font-size: 5em;
+    letter-spacing: 7px;
+    padding:20px;
+    font-style: italic;
+    text-align: center;
+    
+}
+
+span{
+    font-style: oblique;
+    opacity: 0.75;
+}
+h2{
+    font-size: 1.5em;
+    margin: 20px;
+    text-align: center;
+    
+}
+#cafe{
+    width: 900px;
+    margin:auto;
+}
+#cafe nav ul a{
+    color:blue
+}
+#caf{
+    border-bottom: 2px solid tomato;
+}
+#contenido{
+    padding:20px;
+}
+#bebe img{
+    width: 100%;
+}
+#cafe .redes li a img{
+    filter: invert(0);
+}
+h1 a{
+    color:var(--color4);
+    text-decoration: none;
+    
+}
+h1 a:hover{
+    opacity: 50%;
+}
+#taza{
+     float:left; 
+     margin:10px;    
+}
+#cafeina{
+    float:right;
+    margin:10px;
+}
+#foto{
+    width:50px;
+    border-radius: 50%;    
+}
+figure{
+    float:right;
+    text-align: center;
+    font-size: 0.8em;
+    color:#733A19
+}
+#contenido p{
+    text-align: justify;
+    padding:20px;
+    color: var(--color1);
+    
+
+}
+
+/*Galeria
+# Esto es el contenedor donde meterémos las imágenes*/
+#galeria {
+  /*width: 1250px;  /*el ancho nos limitara el numero de imagenes por fila.  */
+  margin: auto;
+  
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.item {
+    width: 30%;  
+    margin:10px;
+    text-align: center; 
+     
+}
+
+.item img {
+  width:100%;
+  box-shadow: 5px 5px 5px var(--color4);
+  
+}
+.item a{
+    opacity: 0.7;
+}
+.item a:hover{
+    opacity: 1;
+}
+#contenido .item p{
+    text-align: center;
+    color:var(--color1);
+    font-style: italic;
+   
+}.video{
+    border:4px double var(--color4);
+    position:relative;
+    padding-bottom: 56.25%;
+    height:0 ;
+    margin-top: 10px;
+    box-shadow: 5px 5px 5px var(--color4);
+    z-index: 10;
+
+}
+.video iframe{
+    width: 100%;
+    position:absolute;
+    top:0;
+    left:0;
+    width: 100%;
+    height: 100%;
+
+}
+/* ========================= */
+/* NOSOTROS */
+/* ========================= */
+
+#nosotros{
+    padding:20px;
+}
+
+.titulo-nosotros{
+    background:#10234a;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-bottom:20px;
+}
+.titulo-nosotros h2{
+    margin:0;
+    color:white;
+    font-size:22px;
+}
+
+.contenido-nosotros{
+    display:flex;
+    gap:25px;
+    margin-bottom: 30px;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.texto-nosotros{
+    width: 65%;
+}
+
+.texto-nosotros h3{
+    margin-bottom:10px;
+    font-size: 18px;
+}
+.texto-nosotros p{
+    text-align:justify;
+    line-height:1.6;
+    font-size:14px;
+    color:#333;
+    margin-bottom:10px;
+}
+
+.imagen-lateral{
+    width: 30%;
+}
+
+.imagen-lateral img{
+    width:100%;
+    height:230px;
+    object-fit:cover;
+}
+
+.galeria-nosotros{
+    display:flex;
+    gap:20px;
+    margin-top:30px;
+    justify-content: space-between;
+}
+
+.galeria-nosotros img{
+    width:49%;
+    border:2px solid #d9bd9c;
+    height: 300px;
+    object-fit:cover;
+}
+.pie{
+    background:#10234a;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:25px;
+    font-size:14px;
+}
+
+/* ========================= */
+/* NOSOTROS (Estructura con CSS Grid) */
+/* ========================= */
+
+#nosotros {
+    padding: 20px;
+}
+
+/* Barra azul de título */
+.titulo-nosotros {
+    background: #10234a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.titulo-nosotros h2 {
+    margin: 0;
+    color: white;
+    font-size: 22px;
+}
+
+/* Contenedor principal con CSS Grid por Columnas y Áreas */
+.contenido-nosotros {
+    display: grid;
+    /* Creamos 2 columnas: la izquierda ocupa 2.2 partes del espacio y la derecha 1 parte */
+    grid-template-columns: 2.2fr 1fr; 
+    gap: 30px;
+    margin-bottom: 30px;
+    /* Definimos las áreas de la rejilla */
+    grid-template-areas: "izquierda derecha";
+}
+
+/* Asignamos el bloque de texto y fotos pequeñas al área izquierda */
+.bloque-izquierdo {
+    grid-area: izquierda;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.texto-nosotros h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.texto-nosotros p {
+    text-align: justify;    
+    text-justify: inter-word; /* Mejora el espacio entre palabras al justificar */
+    line-height: 1.6;        /* Da un espacio cómodo entre las líneas de texto */
+    margin-bottom: 20px;     /* Separa el primer párrafo del segundo */
+    font-size: 14px;         /* Tamaño de letra adecuado */
+    color: #333;             /* Color gris oscuro suave */
+}
+
+
+/* Sub-rejilla Grid para las dos fotos del equipo */
+.galeria-nosotros {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Dos columnas idénticas */
+    gap: 20px;
+    margin-top: 15px;
+}
+
+/* Marcos naranjas/dorados alrededor de las fotos pequeñas */
+.marco-foto {
+    border: 3px solid #d9bd9c;
+    padding: 4px;
+    background-color: white;
+}
+
+.marco-foto img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Asignamos la foto del paisaje al área derecha */
+.imagen-lateral {
+    grid-area: derecha;
+}
+
+/* Hacemos que la foto vertical ocupe todo el alto disponible de su columna */
+.imagen-lateral img {
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Pie de página unificado */
+.pie {
+    background: #10234a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 25px;
+    font-size: 14px;
+}
+/* Asegura que el contenedor use el Grid correctamente en dos columnas limpias */
+.contenido-nosotros {
+    display: grid;
+    grid-template-columns: 2.2fr 1fr; 
+    gap: 30px;
+    align-items: stretch; /* Alinea ambos bloques para que midan lo mismo de alto */
+}
+
+/* Fuerza a la imagen lateral a llenar toda su columna de forma proporcional */
+.imagen-lateral {
+    width: 100%;
+    height: 100%;
+}
+
+.imagen-lateral img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Evita que la foto se estire feo o se rompa */
+    display: block;
+}
+
+
+
+/* MENÚ INTERIOR */
+
+#cafe .menu li a{
+    color:#c08b42;
+}
+
+
+.datos h3{
+    margin-bottom:10px;
+}
+
+.datos h4{
+    color:#b74c3a;
+    margin-top:10px;
+}
+.cafe-contactos{
+    width: 120px;
+    margin-top: 15px;
+}
+/* ========================= */
+/* SECCIÓN CONTACTOS ACTUALIZADA */
+/* ========================= */
+
+#contacto-seccion {
+    padding: 20px;
+    width: 100%;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+/* Contenedor con CSS Grid y Degradado Lineal */
+.contenedor-principal-grid {
+    background: linear-gradient(to right, #cfbba3, #f5eae1); /* Degradado de oscuro a claro */
+    padding: 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Dos columnas de igual ancho */
+    gap: 30px;
+    /* Definimos la cuadrícula: Fila 1 (info y formulario), Fila 2 (el mapa abajo cruzando ambas columnas) */
+    grid-template-areas: 
+        "info formulario"
+        "mapa mapa"; 
+}
+
+/* Asignación de áreas del Grid */
+.bloque-info {
+    grid-area: info;
+}
+
+.bloque-formulario {
+    grid-area: formulario;
+}
+
+.bloque-mapa {
+    grid-area: mapa;
+    margin-top: 15px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Títulos de color marrón rojizo */
+.titulo-marron {
+    color: #a3381a;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Estilo de la Tabla */
+.tabla-datos {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+}
+
+.tabla-datos td {
+    border: 1px solid #b39b82;
+    padding: 10px;
+    font-size: 13px;
+    color: #333;
+    background-color: rgba(255, 255, 255, 0.2); /* Fondo sutil translúcido */
+}
+
+/* Sección de horarios */
+.info-horarios p {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+/* Foto del barista con marco blanco impecable */
+.foto-barista {
+    margin-top: 20px;
+}
+
+.foto-barista img {
+    width: 160px;
+    height: 100px;
+    object-fit: cover;
+    border: 4px solid white; /* Marco blanco como en tu imagen */
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.15);
+}
+
+/* Estilos del Formulario y etiquetas superiores */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.campo label {
+    font-size: 13px;
+    color: #333;
+    font-weight: 500;
+}
+
+.campo input, 
+.campo textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #a39381;
+    font-size: 13px;
+    background-color: white;
+    font-family: inherit;
+}
+
+.campo textarea {
+    height: 90px;
+    resize: none;
+}
+
+/* Botón ENVIAR gris */
+.btn-enviar {
+    background-color: #707070;
+    color: white;
+    border: 1px solid #555;
+    padding: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    margin-top: 5px;
+}
+
+.btn-enviar:hover {
+    background-color: #555;
+}
+
+/* Forzamos al contenedor del mapa a cruzar las dos columnas */
+.bloque-mapa {
+    grid-area: mapa;
+    grid-column: span 2 !important; /* Abre el bloque para que ocupe todo el ancho */
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Le damos el tamaño correcto al mapa real */
+.bloque-mapa iframe {
+    width: 100% !important; /* Ocupa el 100% del contenedor estirado */
+    height: 400px;         /* Le da una buena altura vertical al mapa */
+    border: 4px solid white; 
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    display: block;
+}
+
+
+

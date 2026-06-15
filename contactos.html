@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fifty Coffees - Contactos</title>
+    <!-- Enlace a tus archivos CSS -->
+    <link rel="stylesheet" href="css/estilos.css">
+    <!-- Enlace a la librería de iconos Font Awesome -->
+    <link rel="stylesheet" href="css/all.min.css">
+</head>
+<body>
+
+<div id="cafe">
+
+    <!-- Encabezado con el Logo -->
+    <header class="cabecera-principal">
+        <h1><a href="index.html">fifty coffees</a></h1>
+    </header>
+
+    <!-- Menú de Navegación -->
+    <nav id="navegador">
+        <ul class="menu">
+            <li><a href="index.html"><i class="fa-regular fa-heart"></i>Inicio</a></li>
+            <li><a href="nosotros.html"><i class="fa-solid fa-users"></i>Nosotros</a></li>
+            <li><a href="blog.html"><i class="fa-solid fa-pen"></i>Blog</a></li>
+            <li><a href="galeria.html"><i class="fa-regular fa-image"></i>Galeria</a></li>
+            <li><a href="videos.html"><i class="fa-solid fa-video"></i>Videos</a></li>
+            <!-- ID 'caf' asignado a la pestaña activa para pintarle la línea abajo en CSS -->
+            <li id="caf"><a href="contactos.html"><i class="fa-regular fa-address-book"></i>Contactos</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sección Principal de Contacto (Contenedor del Grid y Degradado) -->
+    <section id="contacto-seccion">
+        <div class="contenedor-principal-grid">
+            
+            <!-- ÁREA IZQUIERDA: Información y Horarios -->
+            <div class="bloque-info">
+                <h3 class="titulo-marron">Información de Contacto</h3>
+                <table class="tabla-datos">
+                    <tr>
+                        <td><strong>Dirección:</strong></td>
+                        <td>Jr. Carabaya 552 - Lima Perú<br>Jr. Camaná 758 - Lima Perú</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Teléfonos:</strong></td>
+                        <td>997 577 470 | 980 978 484 | (01) 5335242</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Email:</strong></td>
+                        <td>info@fiftycoffees.com</td>
+                    </tr>
+                </table>
+
+                <h3 class="titulo-marron">Horario de Atención Presencial</h3>
+                <div class="info-horarios">
+                    <p><strong>Área de Ventas:</strong></p>
+                    <p>De Lunes a Viernes de 8am a 6pm</p>
+                </div>
+
+                <!-- Foto de la taza / barista con marco blanco -->
+                <div class="foto-barista">
+                    <img src="img/cafe contactos.jpg" alt="Taza de café">
+                </div>
+            </div>
+
+            <!-- ÁREA DERECHA: Formulario de Comentarios -->
+            <div class="bloque-formulario">
+                <h3 class="titulo-marron">Déjanos tu comentario</h3>
+                <form class="formulario">
+                    <div class="campo">
+                        <label>Nombre y Apellido</label>
+                        <input type="text">
+                    </div>
+                    <div class="campo">
+                        <label>Celular*</label>
+                        <input type="text" placeholder="999 999 999">
+                    </div>
+                    <div class="campo">
+                        <label>Correo electrónico*</label>
+                        <input type="email" placeholder="nombre@dominio.com">
+                    </div>
+                    <div class="campo">
+                        <label>RUC - Empresa (Opcional)</label>
+                        <input type="text">
+                    </div>
+                    <div class="campo">
+                        <label>Mensaje</label>
+                        <textarea placeholder="Detalle tu experiencia a continuación como punto de inicio"></textarea>
+                    </div>
+                    <button type="submit" class="btn-enviar">ENVIAR</button>
+                </form>
+            </div>
+            <!-- ÁREA INFERIOR: Mapa de Google Maps (Cruza ambas columnas) -->
+            <div class="bloque-mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d820.2767726355364!2d-77.03255702270236!3d-12.049307490393781!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c8b7cb32c82b%3A0x2355d505fc223ffa!2sLima%20Caf%C3%A9!5e0!3m2!1ses-419!2spe!4v1781498083523!5m2!1ses-419!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+        </div> <!-- Cierre del contenedor principal Grid -->
+    </section>
+    <!-- Pie de página unificado -->
+    <footer class="pie">
+        <p>Copyright 2024 - Todos los Derechos reservados</p>
+        <ul class="redes">
+            <li><a href="#"><img src="img/gorjeo.png" alt="Twitter/X"></a></li>
+            <li><a href="#"><img src="img/facebook.png" alt="Facebook"></a></li>
+            <li><a href="#"><img src="img/instagram.png" alt="Instagram"></a></li>
+            <li><a href="#"><img src="img/tik-tok.png" alt="TikTok"></a></li>
+        </ul>
+    </footer>
+
+</div>
+
+</body>
+</html>
